@@ -4,8 +4,8 @@ Here's a simple but effective way of customising Aquamacs so that it opens by de
 
 **NB: There are reports that this customisation can mess with native keyboard shortcuts. If this happens to you, then do let me know!** mr.danielross@gmail.com
 
-Here's a screen-shot:\\
-{{:examples:screen-shot-2015-12-04-at-14-11-37.png?200|}}
+Here's a screen-shot:
+![screen shot](https://raw.githubusercontent.com/wiki/mdedwards/slippery-chicken/media/screen-shot-2015-12-04-at-14-11-37.png)
 
 If you want to do make your slippery chicken interface look similar then just copy the following code to the bottom of the init file and save. It's as easy as that! 
 
