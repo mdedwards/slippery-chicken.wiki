@@ -1,6 +1,6 @@
 # using github
 
-Since 2017 slippery chicken uses [github](https///github.com/mdedwards/slippery-chicken) to manage its code repository. 
+Since 2017 slippery chicken uses [github](https://github.com/mdedwards/slippery-chicken) to manage its code repository. 
 
 You can download the code directly from github.com, use github desktop, or you can use git on the command line (in the terminal, assuming your operating system offers one):
 
