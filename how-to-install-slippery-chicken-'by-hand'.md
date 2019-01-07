@@ -40,7 +40,7 @@ terminal application:
 
 Grab your preferred version of the text editor Emacs: Aquamacs on OSX or Emacs for all systems:
 
-http://aquamacs.org \\
+http://aquamacs.org 
 https://www.gnu.org/software/emacs/
 
 #### SLIME
