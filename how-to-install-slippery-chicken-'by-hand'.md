@@ -64,7 +64,7 @@ If you want to write scores quickly using Common Music Notation, grab the latest
 Get the latest source code from
 http://michael-edwards.org/sc/source.html or https://github.com/mdedwards/slippery-chicken
 
-If downloading from github.com create an empty 'bin' directory at the same level as the directory containing all the slippery chicken .lsp files. For more details on git see [using github](misc/using_github)
+If downloading from github.com create an empty 'bin' directory at the same level as the directory containing all the slippery chicken .lsp files. For more details on git see [using github](https://github.com/mdedwards/slippery-chicken/wiki/using-github)
 
 ### Initialisation files
 
