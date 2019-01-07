@@ -38,10 +38,7 @@ terminal application:
 
 ### Emacs
 
-Grab your preferred version of the text editor Emacs: Aquamacs on OSX or Emacs for all systems:
-
-http://aquamacs.org 
-https://www.gnu.org/software/emacs/
+Grab your preferred version of the text editor Emacs: [Aquamacs](http://aquamacs.org ) on OSX or [Emacs](https://www.gnu.org/software/emacs/) for all systems.
 
 #### SLIME
 
