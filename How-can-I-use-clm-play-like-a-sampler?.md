@@ -19,11 +19,12 @@ By default, [clm-play](http://michael-edwards.org/sc/manual/sc-and-clm.html#what
 	                     ;; now skip the gunk after note info
 	                     note (subseq note 0 (if (char= #\s (elt note 1))
 	                                             3 2)))
-	               ;; samples notes use middle C = C3 so have to transpose up an 8ve
+	               ;; samples' notes use middle C = C3 so have to transpose up an 8ve
 	               (+ (note-to-midi (read-from-string note))
 	                  12)))))
 	    ;; get the note info and set the frequency slot of each sndfile object in
-	    ;; the palette
+	    ;; the palette. NB the name-fun must return MIDI note numbers rather than
+            ;; frequencies.
 	    (set-frequency-from-filename tp :name-fun #'tp-name)
 	    ;; replace any existing sndfile-palette in my slippery-chicken object and
 	    ;; also give it a new place to write sound files
