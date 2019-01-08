@@ -1,6 +1,6 @@
 ### How can I 'roll my own' slippery chicken?
 
-Using ''make-slippery-chicken'', with the attendant palettes, maps, instruments, etc. is not everyone's cup of tea. I've written several pieces myself where, for example, the pitch selection is not done by slippery chicken but by another procedure altogether (e.g. my [hyperboles](http://michael-edwards.org/wp/?tag=hyperboles) series). Then there are pieces like [don't flinch](http://michael-edwards.org/wp/?p=35) where slippery-chicken events are generated and rendered into MIDI files, but a slippery-chicken object itself is never instantiated.
+Using `make-slippery-chicken`, with the attendant palettes, maps, instruments, etc. is not everyone's cup of tea. I've written several pieces myself where, for example, the pitch selection is not done by `slippery chicken` but by another procedure altogether (e.g. my [hyperboles](http://michael-edwards.org/wp/?tag=hyperboles) series). Then there are pieces like [don't flinch](http://michael-edwards.org/wp/?p=35,) where slippery-chicken events are generated and rendered into MIDI files, but a slippery-chicken object itself is never instantiated.
 
 There are times however when you'd like to generate events on the fly and incorporate them somehow into a slippery-chicken object in order to take advantage of the score-/MIDI-/sound-file writing capabilities of the slippery-chicken class. The following example should get you started with this.
 
