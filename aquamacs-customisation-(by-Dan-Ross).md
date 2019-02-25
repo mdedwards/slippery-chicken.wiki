@@ -56,5 +56,5 @@ NB: I do not know where your init file is if you are not running sc on a mac usi
 	
         ;; DJR - Thu 13 Oct 2016 10:55:12 BST
 	;; Stop Aquamacs asking to save changes each time
-(custom-set-variables '(aquamacs-save-options-on-quit nil))`
+        (custom-set-variables '(aquamacs-save-options-on-quit nil))
 
