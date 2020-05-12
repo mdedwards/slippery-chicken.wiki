@@ -20,7 +20,7 @@ list building/manipulation procedures:
        (bar2 '(e e q. e))
        (bar3 '(s x 12))
        (s1 (list (list (cons '(3 4) bar1) bar2 bar3 bar2)))
-       (s2 (list (list (cons '(3 4) bar1) bar2 bar3 bar2))))
+       (s2 (list (list (cons '(3 4) bar1) bar1 bar3 bar2))))
   (make-rsp 'test (list
                    (list 'rs1 s1)
                    (list 'rs2 s2))))
