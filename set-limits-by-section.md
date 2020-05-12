@@ -7,8 +7,7 @@ http://michael-edwards.org/sc/manual/pitches.html#set-limits
 For example, in the first part of my [*for Magda Cordell, if she'll have
 it*](http://michael-edwards.org/work.php?workid=184), the piano part is
 controlled by set-limits to create an overall descending motion. You can listen
-at [bandcamp]
-(https://sumtone.bandcamp.com/track/for-magda-cordell-if-shell-have-it)
+at [bandcamp](https://sumtone.bandcamp.com/track/for-magda-cordell-if-shell-have-it)
 
 Sometimes you don't want to have interpolating limits, rather abrupt changes on
 section boundaries. This is where the set-limits-by-section method comes in
