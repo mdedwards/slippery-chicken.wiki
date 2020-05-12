@@ -13,11 +13,11 @@ and read all about set-limits in the
 Sometimes though you don't want to have interpolating limits, rather, you need
 abrupt pitch range changes on section boundaries. This is where the
 set-limits-by-section method comes in handy. As this is a slippery-chicken
-method, it begs the question of what comes first, the creation of the
-slippery-chicken instance, with all its pitches selected, or the algorithmic
-generation of set-limits based on the section boundaries (which may be at
-unknown bar numbers, and may even change as you develop and increase/decrease
-the length of the piece)?
+method, it begs the question what comes first, the creation of the
+slippery-chicken instance, with all its pitches selected as per usual (without
+set-limits), or the algorithmic generation of set-limits based on the section
+boundaries (which may be at unknown bar numbers, and may even change as you
+develop and increase/decrease the length of the piece)?
 
 This chicken-before-the-egg problem can be solved with sc-init.
 This method is actually called by the system every time you initialise a
