@@ -1,8 +1,8 @@
 # set-limits-by-section
 
 I find using set-limits in slippery-chicken is really powerful at providing
-forward-movement in the pitch domain. Read all about it at
-http://michael-edwards.org/sc/manual/pitches.html#set-limits
+forward-movement in the pitch domain. You can read all about set-limits in the
+[manual](http://michael-edwards.org/sc/manual/pitches.html#set-limits).
 
 For example, in the first part of my [*for Magda Cordell, if she'll have
 it*](http://michael-edwards.org/work.php?workid=184), the piano part is
