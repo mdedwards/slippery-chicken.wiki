@@ -9,7 +9,7 @@ list building/manipulation procedures:
 (in-package :sc)
 
 ;; explicitly create a 4-bar rthm-seq using 3 pre-defined bars
-(let* ((bar1 '(q q q)) ; remember that these a just symbols for now
+(let* ((bar1 '(q q q)) ; remember that these qs are just symbols for now
        (bar2 '(e e q. e))
        (bar3 '(s x 12)))
        ;;                                     don't forget the time-signature
