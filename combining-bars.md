@@ -37,7 +37,7 @@ list building/manipulation procedures:
               (2 (1 1 1 1 1))
               (3 (1 1 1 1 1)))
    :rthm-seq-palette
-   ;; things start getting a little cumbersons here, with all the calls to list
+   ;; things start getting a little cumbersome here, with all the calls to list
    (list
     (list 1 (list (list (cons '(3 4) bar1) bar2 bar3 bar2)))
     (list 2 (list (list (cons '(3 4) bar2) bar1 bar3 bar2))))
