@@ -19,7 +19,7 @@ set-limits), or the algorithmic generation of set-limits based on the section
 boundaries (which may be at unknown bar numbers, and may even change as you
 develop and increase/decrease the length of the piece)?
 
-This chicken-before-the-egg problem can be solved with sc-init.
+This chicken-before-the-egg problem can be solved with `sc-init`.
 This method is actually called by the system every time you initialise a
 slippery-chicken object, but it can also be called again, explicitly, if you
 need to regenerate the piece:
