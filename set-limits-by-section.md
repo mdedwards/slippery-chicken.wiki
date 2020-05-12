@@ -7,20 +7,21 @@ http://michael-edwards.org/sc/manual/pitches.html#set-limits
 For example, in the first part of my [*for Magda Cordell, if she'll have
 it*](http://michael-edwards.org/work.php?workid=184), the piano part is
 controlled by set-limits to create an overall descending motion. You can listen
-at [bandcamp](https://sumtone.bandcamp.com/track/for-magda-cordell-if-shell-have-it)
+at [bandcamp](https://sumtone.bandcamp.com/track/for-magda-cordell-if-shell-have-it).
 
-Sometimes you don't want to have interpolating limits, rather abrupt changes on
-section boundaries. This is where the set-limits-by-section method comes in
-handy. As this is a slippery-chicken method, it begs the question of what comes
-first, the creation of the slippery-chicken instance, with all its pitches
-selected, or the algorithmic generation of set-limits based on the section
-boundaries (which may be at unknown bar numbers--which may even change as you
-develop and increase/decrease the length of the piece).
+Sometimes though you don't want to have interpolating limits, rather, you need
+abrupt pitch range changes on section boundaries. This is where the
+set-limits-by-section method comes in handy. As this is a slippery-chicken
+method, it begs the question of what comes first, the creation of the
+slippery-chicken instance, with all its pitches selected, or the algorithmic
+generation of set-limits based on the section boundaries (which may be at
+unknown bar numbers, and may even change as you develop and increase/decrease
+the length of the piece)?
 
 This chicken-before-the-egg situation is handled by a largely unknown method:
 sc-init. This is actually called for your every time you initialise a
 slippery-chicken object, but it can also be called again, explicitly, if you
-need to regenerated the piece:
+need to regenerate the piece:
 
 ```lisp
 (let ((mini
