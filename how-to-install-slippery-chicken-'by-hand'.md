@@ -68,36 +68,39 @@ If downloading from github.com create an empty 'bin' directory at the same level
 
 ### Initialisation files
 
-In order for all the software to work together we'll need two initialisation ('dot') files in your home directory (abbreviated to ~/ on UNIX systems). You can write these with your favourite text editor (Emacs, no doubt) but beware that some operating systems don't like you writing 'dot' files so you'll have to persuade them somehow.
+In order for all the software to work together we'll need two initialisation ('dot') files in your home directory (abbreviated to ~/ on UNIX systems). You can write these with your favourite text editor (Emacs, no doubt) but beware that some operating systems don't like you writing 'dot' files so you'll have to persuade them somehow. If you use Aquamacs on Mac OSX, the recommended init file is found here: "/Library/Preferences/Aquamacs Emacs/Preferences.el".
 
 #### ~/.emacs
 
-	
-	;;; replace with correct path of slime  
-	(add-to-list 'load-path "~/slime-2.20/") 
-	(require 'slime)
-	(setq slime-lisp-implementations
-	      '((sbcl ("/usr/local/bin/sbcl" "--core"
-	               ;; replace with correct path of sbcl
-	               "/usr/local/Cellar/sbcl/1.4.0/lib/sbcl/sbcl.core"
-	               "--dynamic-space-size" "2147"))))
-	(slime-setup '(slime-fancy))
+```lisp
+;;; DJR Tue 2 Jun 2020 13:24:00 BST
+;;; Updated this to use a wildcard so that your install will work no matter what
+;;; version of SBCL you are using.
+(let ((sbcl-local (car (file-expand-wildcards
+			"/usr/local/Cellar/sbcl/*/lib/sbcl/sbcl.core"))))
+  (setq slime-lisp-implementations
+	`((sbcl ("/usr/local/bin/sbcl"
+		 "--core"
+		 ;; replace with correct path of sbcl
+		 ,sbcl-local
+		 "--dynamic-space-size" "2147")))))
+```
 
 
 #### ~/.swank.lisp
 
-	
-	;;; replace these paths with the correct locations of clm, cmn, and slippery 
-	;;; chicken.
-	(load "~/lisp/clm-5/all.lisp") ; <-- if you're going to use it
-	(load "~/lisp/cmn/cmn-all.lisp") ; <-- if you're going to use it
-	(load "~/sc/src/all.lsp")
-
+```lisp
+;;; replace these paths with the correct locations of clm, cmn, and slippery 
+;;; chicken.
+(load "~/lisp/clm-5/all.lisp") ; <-- if you're going to use it
+(load "~/lisp/cmn/cmn-all.lisp") ; <-- if you're going to use it
+(load "~/sc/src/all.lsp")
+```
 
 ### Starting Lisp in Emacs
 
 Once you've fired up emacs you need to start Lisp by issuing the command 'slime'. You do this by typing Alt x (or Escape x) then slime.  The 'alt' key is 'option' on Macs. (Alt x creates the prompt in the mini-buffer at the bottom of the Emacs window; you then type your command there and hit return.)
 
-Once Lisp has started you should see a prompt. To get into the slippery chicken package type either (sc) or (in-package :sc)
+Once Lisp has started you should see a prompt. To get into the slippery chicken package type either `(sc)` or `(in-package :sc)`
 
-In order to quit Lisp you do Alt x slime-quit-lisp
+In order to quit Lisp you do ALT x slime-quit-lisp, or in Emacs parlance: `M-x slime-quit-lisp`
