@@ -1,8 +1,9 @@
 # combining bars into rhythm sequences
 
 You might want to define some isolated bars then use and re-use them in various
-combinations to form rhythm sequences. This is done using standard Common Lisp
-list building/manipulation procedures:
+combinations to form rhythm sequences. You might first of all want to take a look at 
+the [make-rthm-seq-from-fragments](http://michael-edwards.org/sc/robodoc/rthm-seq_lsp.html#rthm2dseq2fmake2drthm2dseq2dfrom2dfragments) function but such things 
+can also be done using standard Common Lisp list building/manipulation procedures:
 
 
 ```lisp
