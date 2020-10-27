@@ -1,7 +1,7 @@
 # how to install slippery chicken 'by hand'
 
 ### Introduction
-The following describes how to install slippery chicken and related packages for use with Emacs and the SLIME Emacs`<->`Lisp interface.
+The following describes how to install slippery chicken and related packages for use with Emacs and the SLIME Emacs`<->`Lisp interface. It is focused on installation on a Mac but will also work with slight modifications on Linux. Slippery chicken will also work on Windows but configuring the C Compiler to work with CLM might not be easy; this will only be an issue if you want to generate sound files though. For score and MIDI output Windows installation should be trivial.
 
 ### Lisp
 
@@ -35,6 +35,7 @@ terminal application:
 
 `xcode-select --install`
 
+This seems to be broken on Catalina (10.15) so if it doesn't work for you, then get the package directly from https://developer.apple.com/download/more/
 
 ### Emacs
 
