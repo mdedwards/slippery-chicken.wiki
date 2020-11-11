@@ -12,6 +12,7 @@ On Macs this should be very simple to install. Just open your terminal app and i
 	
 	brew install sbcl
 
+If you don't have brew on your OSX system, then you can get it from https://brew.sh/
 
 Linux has its own application managers similar to brew, e.g. yum or apt.
 
@@ -69,7 +70,7 @@ If downloading from github.com create an empty 'bin' directory at the same level
 
 ### Initialisation files
 
-In order for all the software to work together we'll need two initialisation ('dot') files in your home directory (abbreviated to ~/ on UNIX systems). You can write these with your favourite text editor (Emacs, no doubt) but beware that some operating systems don't like you writing 'dot' files so you'll have to persuade them somehow. If you use Aquamacs on Mac OSX, the recommended init file is found here: "/Library/Preferences/Aquamacs Emacs/Preferences.el".
+In order for all the software to work together we'll need two initialisation ('dot') files in your home directory (abbreviated to ~/ on UNIX systems). You can write these with your favourite text editor (Emacs, no doubt) but beware that some operating systems don't like you writing 'dot' files so you'll have to persuade them somehow. If you use Aquamacs on Mac OSX, the recommended init file is found here at "/Library/Preferences/Aquamacs Emacs/Preferences.el".
 
 #### ~/.emacs
 
