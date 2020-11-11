@@ -82,7 +82,6 @@ In order for all the software to work together we'll need two initialisation ('d
   (setq slime-lisp-implementations
 	`((sbcl ("/usr/local/bin/sbcl"
 		 "--core"
-		 ;; replace with correct path of sbcl
 		 ,sbcl-local
 		 "--dynamic-space-size" "2147")))))
 ```
