@@ -75,6 +75,10 @@ In order for all the software to work together we'll need two initialisation ('d
 #### ~/.emacs
 
 ```lisp
+;;; Make sure slime source can be found so that the emacs<->lisp interface works
+(add-to-list 'load-path "/Applications/slime-2.26/")) ; <-- change path?
+(require 'slime)
+
 ;;; DJR Tue 2 Jun 2020 13:24:00 BST
 ;;; Updated this to use a wildcard so that your install will work no matter what
 ;;; version of SBCL you are using.
