@@ -1,9 +1,9 @@
 # how to install slippery chicken 'by hand'
 
 ### Try the script first
-If you've not worked with Lisp before and you don't have a working Lisp implementation on your computer, the first thing to try is the script based installation of slippery-chicken and related components. This should work on Macs and Debian/Ubuntu Linux systems. Just start your terminal application, copy/paste the following line at the prompt, and hit return. Note that this will create a 'lisp' directory in your home directory, or in whichever directory your terminal is currently in, so make sure you don't already have a lisp directory there.
+If you've not worked with Lisp before and you don't have a working Lisp implementation on your computer, the first thing to try is the script-based installation of slippery-chicken and related components. This should work on Macs and Debian/Ubuntu Linux systems. Just start your terminal application, copy/paste the following line at the prompt, and hit return. Note that this will create a `lisp` directory in your home directory, or in whichever directory your terminal is currently in, so make sure you don't already have a lisp directory there.
 
-`mkdir lisp; cd lisp; curl https://michael-edwards.org/sc/sc-install -o sc-install; chmod u+x sc-install; ./sc-install`
+`curl https://michael-edwards.org/sc/sc-install -o sc-install; chmod u+x sc-install; ./sc-install`
 
 If that works properly, then you can start Lisp by simply typing `sbcl` in the terminal. The first time you do this, it should compile various packages. This might take a while, so be patient. The next time you run `sbcl` it should start much faster.
 
