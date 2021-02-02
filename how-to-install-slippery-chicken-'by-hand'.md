@@ -5,7 +5,7 @@ If you've not worked with Lisp before and you don't have a working Lisp implemen
 
 `curl https://michael-edwards.org/sc/sc-install -o sc-install; chmod u+x sc-install; ./sc-install`
 
-If that works properly, then you can start Lisp by simply typing `sbcl` in the terminal. The first time you do this, it should compile various packages. This might take a while, so be patient. The next time you run `sbcl` it should start much faster.
+If that works properly, then you can start Lisp by simply typing `sbcl` in the terminal. The first time you do this, it should compile various packages. This might take a while, so be patient. The next time you run `sbcl` it should start much faster. In any case, once you see a funny chicken ascii-art logo and the `*` prompt, you're in the slippery chicken package and ready to go.
 
 If for some reason the above doesn't work, and/or you'd prefer to take things one step at a time---or in particular if you'd like to work with Lisp in conjunction with the text editor Emacs and SLIME, which I highly recommend---then proceed as described below.
 
