@@ -16,7 +16,7 @@ If you use the sc app, the init file can be found here: "/Applications/slippery-
 Otherwise, it is probably here: "~/.emacs" or here: "~/Library/Preferences/Aquamacs Emacs/Preferences.el"
 
 NB: I do not know where your init file is if you are not running sc on a mac using the app. You'll have to locate it for yourself.
-
+```lisp
     ;;; Aquamacs Customisation code. Just add it to your init file!
 
     ;; Set the colour theme and highlighting
@@ -56,3 +56,4 @@ NB: I do not know where your init file is if you are not running sc on a mac usi
     ;; DJR - Thu 13 Oct 2016 10:55:12 BST
     ;; Stop Aquamacs asking to save changes each time
     (custom-set-variables '(aquamacs-save-options-on-quit nil))
+```
