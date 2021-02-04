@@ -7,7 +7,7 @@ If you've not worked with Lisp before and you don't have a working Lisp implemen
 
 If that works properly, then you can start Lisp by simply typing `sbcl` in the terminal, or you can start the [emacs text editor](https://www.gnu.org/software/emacs/) (type emacs at the terminal prompt) and run Lisp via the [slime package](https://www.common-lisp.net/project/slime/). 
 
-However you run Lisp, it should compile various packages the first time it runs. This might take a while, so be patient. The next time you start it, it should be ready quicker. In any case, once you see a funny chicken ascii-art logo and the `*` prompt, you're in the slippery chicken package and ready to go.
+However you run Lisp, it should compile various packages the first time it runs. This might take a while, so be patient. The next time you start it, it should be ready quicker. In any case, once you see a funny chicken ascii-art logo and a prompt (perhaps just `*`), you're in the slippery chicken package and ready to go.
 
 If for some reason the above doesn't work, and/or you'd prefer to take things one step at a time, then proceed as described below.
 
