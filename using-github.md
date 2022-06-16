@@ -28,7 +28,7 @@ If you get the source code from github, make sure you create an empty 'bin' dire
 	sc/doc
 
 ### problems switching to the michael branch
-In June 2022 on MacOS 12.4 I saw the following problem when issuing 'git checkout Michael': 
+In June 2022 on MacOS 12.4 I saw the following problem when issuing 'git checkout michael': 
 
 error: pathspec 'michael' did not match any file(s) known to git
 
