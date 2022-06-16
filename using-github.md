@@ -30,10 +30,10 @@ If you get the source code from github, make sure you create an empty 'bin' dire
 ### problems switching to the michael branch
 In June 2022 on MacOS 12.4 I saw the following problem when issuing 'git checkout michael': 
 
-error: pathspec 'michael' did not match any file(s) known to git
+	error: pathspec 'michael' did not match any file(s) known to git
 
 If you see this problem try the following two commands:
 
-git fetch origin michael:michael
-git checkout -f michael
+	git fetch origin michael:michael
+	git checkout -f michael
 
