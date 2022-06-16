@@ -13,8 +13,8 @@ There are times however when you'd like to generate events on the fly and incorp
                     (make-event (nth (random chord-len) chord) 32)))
        (bars '())
        (ate 0)
-       bar
-       sc)
+       (bar nil)
+       (sc nil))
   (loop while events do
        (setq bar (make-rthm-seq-bar '((4 4))) ; make an empty bar
              ;; fill the bar with the events we made. This method will stop once
