@@ -6,7 +6,7 @@ You can download the code directly from github.com, use github desktop, or you c
 
     git clone https://github.com/mdedwards/slippery-chicken
 
-The code will then be in the newly created slippery-chicken folder. If you ever need to update the code you can do:
+The code will then be in the newly created slippery-chicken folder. If you ever need to update the code you can do this in the terminal (if your terminal is in the slippery-chicken directory):
 
     git pull origin master
 
@@ -27,4 +27,13 @@ If you get the source code from github, make sure you create an empty 'bin' dire
 	sc/src
 	sc/doc
 
+### problems switching to the michael branch
+In June 2022 on MacOS 12.4 I saw the following problem when issuing 'git checkout Michael': 
+
+error: pathspec 'michael' did not match any file(s) known to git
+
+If you see this problem try the following two commands:
+
+git fetch origin michael:michael
+git checkout -f michael
 
