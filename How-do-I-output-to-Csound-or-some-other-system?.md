@@ -2,8 +2,6 @@
 
 As of March 2023, *slippery chicken* is capable of generating Csound scores and rendering sound files via the methods *write-csound-score* and *csound-play*. The following example should provide a quick overview of how to incorporate sound synthesis using Csound. More thorough explanation and insights are to be found in the code documentation.
 
-### A basic example with csound-play
-
     (let ((mini
             (make-slippery-chicken
              '+mini+
