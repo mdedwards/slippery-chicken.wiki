@@ -1,4 +1,4 @@
-## Csound
+## Csound (by Ruben Philipp)
 
 As of March 2023, *slippery chicken* is capable of generating Csound scores and rendering sound files via the methods *write-csound-score* and *csound-play*. The following example should provide a quick overview of how to incorporate sound synthesis using Csound. More thorough explanation and insights are to be found in the code documentation.
 
@@ -84,6 +84,9 @@ This basic example assumes you have a Csound orchestra file (*mini-orchestra.org
                    
 Here, a custom function – *csound-p-fields-custom* – is defined. This renders different p-field-sets for each player. Player *vln* is associated with the (hypothetical) Csound instrument 1, which generates – just as in the former example – a tone of pitch *p4* and amplitude *p5*. Again, player *vlc* calls the Csound instrument 2, which might be a simple sampler capable of playing one out of ten pre-loaded sound files. These are identified by an index (1 <= i <= 10) which is expected to be *p4*. *p5* determines the amplitude of the playback. 
 The samples, in this example, will be selected cyclically, while each event of the player is allocated one of the ten available samples. As there is one sound file per event, chords will be treated as pitches, i.e. every chord results in a list instead of a list of lists of p-fields.
+
+
+If you encounter any inconvenience or would like to come up with suggestions for improvement, feel free to create an issue, write some code or reach out to ruben.philipp@folkwang-uni.de.
 
 
 ## Other systems
