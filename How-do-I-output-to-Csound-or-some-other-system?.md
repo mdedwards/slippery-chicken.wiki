@@ -35,7 +35,7 @@ As of March 2023, *slippery chicken* is capable of generating Csound scores and 
                    
 ```
 
-This basic example assumes you have a Csound orchestra file (*mini-orchestra.org*) prepared which includes two instrument definitions (instr 1 and 2) interpreting p4 as frequency and p5 as amplitude. However, it is possible to implement custom value allocations and assignments via the *:p-fields* argument *csound-play* respectively *write-csound-score*, illustrated as follows.
+This basic example assumes you have a Csound orchestra file (*mini-orchestra.orc*) prepared which includes two instrument definitions (instr 1 and 2) interpreting p4 as frequency and p5 as amplitude. However, it is possible to implement custom value allocations and assignments via the *:p-fields* argument *csound-play* respectively *write-csound-score*, illustrated as follows.
 
 ```lisp
 (defun csound-p-fields-custom (event event-num cs-instrument)
