@@ -110,7 +110,7 @@ $lpcommand $scarg $noext $lpfile
 Make sure to adjust the variables `lpcommand` and `convertcommand` to your
 system's configuration.
 
-After evaluating the `(set-sc-config 'lilypond-command ...`, your should be 
+After evaluating the `(set-sc-config 'lilypond-command ...`, you should be 
 able to use `lp-display` to generate your scores as PDF files.
 
 ## Footnotes
