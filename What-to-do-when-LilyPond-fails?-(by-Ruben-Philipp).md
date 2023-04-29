@@ -33,7 +33,7 @@ estimated via the `\version` command in the files, or explicitly using the
 running on your system. The LilyPond files parsed with this process should then
 be validly readable and interpretable with the `lilypond` command. The following
 example illustrates the process of automatically converting all .ly files 
-contained in a certain directory and saving (this is what edit demands `--edit`)
+contained in a certain directory and saving (this is what `--edit` demands)
 the updated files using the name of the original file. Copies of the original 
 files will be created with a tilde ("~") added to the filename-suffix.
 
