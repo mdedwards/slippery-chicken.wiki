@@ -79,7 +79,7 @@ contained in the file lp-display-autoconvert.sh:
 ################################################################################
 ### This script should be invoked by slippery-chicken lp-display
 ### as the lp-command. It automatically converts all .ly files in
-### the directroy of the lpfile (which is the main lilypond file of
+### the directoroy of the lpfile (which is the main lilypond file of
 ### the sc piece) and runs the lpcommand thereafter.
 ### NB: This file must be executable (chmod 755)
 ###
