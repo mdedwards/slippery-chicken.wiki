@@ -103,7 +103,7 @@ $convertcommand --edit --from=2.20.0 $lpfiledir/*.ly
 $lpcommand $scarg $noext $lpfile
 
 ################################################################################
-### EOF lp-display-autonvert.sh
+### EOF lp-display-autoconvert.sh
 
 ```
 
