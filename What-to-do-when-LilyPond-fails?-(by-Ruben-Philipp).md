@@ -113,6 +113,7 @@ system's configuration.
 After evaluating the `(set-sc-config 'lilypond-command ...`, your should be 
 able to use `lp-display` to generate your scores as PDF files.
 
+## Footnotes
 
 [^1]: This is achieved by setting the `lilypond-command` according to your system's
 configuration, e.g. via `(set-sc-config 'lilypond-command "/path/to/lilypond")`.
