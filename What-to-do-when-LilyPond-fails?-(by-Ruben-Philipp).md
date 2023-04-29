@@ -97,7 +97,7 @@ lpcommand="/opt/homebrew/Cellar/lilypond/2.24.1/bin/lilypond"
 convertcommand="/opt/homebrew/Cellar/lilypond/2.24.1/bin/convert-ly"
 
 ### run convert-ly on all lilypond files in the given directory
-$convertcommand --edit --version=2.20.0 $lpfiledir/*.ly
+$convertcommand --edit --from=2.20.0 $lpfiledir/*.ly
 
 ### run lilypond
 $lpcommand $scarg $noext $lpfile
