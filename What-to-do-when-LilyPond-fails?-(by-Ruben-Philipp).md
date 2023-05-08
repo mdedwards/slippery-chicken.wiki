@@ -1,4 +1,5 @@
-It is not unlikely that the call to `lp-display` exits with an error or files
+Although slippery-chicken's LilyPond-support is well-tested on various systems 
+with different specifications, it might occur that the call to `lp-display` exits with an error, or files
 generated via `write-lp-data-for-all` cannot be properly parsed by `lilypond`,
 even with a working copy of LilyPond installed on your system and a properly
 configured slippery-chicken environment[^1]. 
