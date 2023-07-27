@@ -22,6 +22,8 @@ on your machine implements a (slightly) different syntax, which can cause
 erroneous results or lead to grave errors when parsing a .ly file with
 `lilypond`. 
 
+*Generally*, if you run into any of such complications (as described above) with LilyPond generation, please feel encouraged to launching an issue on GitHub, so that the issue can be resolved (from) within slippery-chicken's core.
+
 ## Automatic conversion of LilyPond files
 
 This is not an existential issue as LilyPond aims at backwards compatibility
