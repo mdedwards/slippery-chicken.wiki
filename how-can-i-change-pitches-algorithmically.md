@@ -3,7 +3,7 @@
 I've made quite a few pieces with `make-slippery-chicken` where I'm not actually
 interested in the pitches generated, but I am very much interested in the
 rhythmic and related structures offered by the function and resultant object. In
-those cases it's necessary to change instruments' pitches *after the fact*,
+those cases it's necessary to change instruments' pitches *post hoc*,
 using [*post-generation
 editing*](https://michael-edwards.org/sc/manual/post-gen-editing.html)
 techniques.
