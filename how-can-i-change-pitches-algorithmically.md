@@ -1,4 +1,4 @@
-### How can I change pitches algorithmically.
+### How can I change pitches algorithmically?
 
 I've made quite a few pieces with `make-slippery-chicken` where I'm not actually
 interested in the pitches generated, but I am very much interested in the
