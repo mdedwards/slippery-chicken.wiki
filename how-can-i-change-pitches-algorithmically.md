@@ -41,7 +41,7 @@ unison playing over all notes of a piece.
     ;; we've used an x-axis from 0-100 (or whatever), but need to stretch this
     ;; over all the notes in the whole piece (including, for simplicity's sake
     ;; the main-player)
-    (setq change-chance-env (new-lastx change-chance-env (num-notes sc)))
+    (setq change-chance-env (new-lastx change-chance-env (1- (num-notes sc))))
     (loop for event in all-events do
              (when (needs-new-note event) ; only process attacked notes
                (if (eq main-player (player event))
