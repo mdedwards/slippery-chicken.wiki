@@ -6,9 +6,11 @@ rhythmic and related structures offered by the function and resultant object. In
 those cases it's necessary to change instruments' pitches *after the fact*,
 using [*post-generation
 editing*](https://michael-edwards.org/sc/manual/post-gen-editing.html)
-techniques. Below is an interesting example, prompted by Diana Ortiz, where a
-piece is first of all generated with `make-slippery-chicken`, then, according to
-a *chance-curve* which is automagically extrapolated over the whole piece,
+techniques.
+
+Below is an interesting example, prompted by Diana Ortiz, where a piece is first
+of all generated with `make-slippery-chicken`, then, according to a
+*chance-curve* which is automagically extrapolated over the whole piece,
 instruments' notes are changed to those of another player. In this way we can
 very easily control the amount of unison playing over all notes of a piece.
 
