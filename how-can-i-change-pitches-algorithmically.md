@@ -4,12 +4,12 @@ I've made quite a few pieces with `make-slippery-chicken` where I'm not actually
 interested in the pitches generated, but I am very much interested in the
 rhythmic and other structures the function and resultant object offers. In those
 cases it's necessary to change instruments' pitches *after the fact*, using
-post-generation editing techniques. Below is an interesting example, prompted by
-Diana Ortiz, where a piece is first of all generated with
-`make-slippery-chicken`, then, according to a 'chance-curve', extrapolated over
-the whole piece, instruments' notes are changed to those of another player. In
-this way we can very easily control the amount of unison playing over all notes
-of a piece.
+*post-generation editing* techniques. Below is an interesting example, prompted
+by Diana Ortiz, where a piece is first of all generated with
+`make-slippery-chicken`, then, according to a *chance-curve* automagically
+extrapolated over the whole piece, instruments' notes are changed to those of
+another player. In this way we can very easily control the amount of unison
+playing over all notes of a piece.
 
 
 ```lisp
