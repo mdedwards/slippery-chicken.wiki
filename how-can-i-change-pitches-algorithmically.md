@@ -1,15 +1,23 @@
 ### How can I change pitches algorithmically.
+I've made quite a few pieces with `make-slippery-chicken` where I'm not actually
+interested in the pitches generated, though I am very much interested in
+rhythmic and other structures the function and resultant object offers. In those
+cases it's necessary to change instruments' pitches 'after the fact', using
+post-generation editing techniques. Below is an interesting example, prompted by
+Diana Ortiz, where a piece is first of all generated with
+`make-slippery-chicken`, then, according to a 'chance-curve', extrapolated over
+the whole piece, instruments' notes are changed to those of another player. In
+this way we can very easily control the amount of unison playing over all notes
+of a piece.
 
-Using `make-slippery-chicken`, with the attendant palettes, maps, instruments, etc. is not everyone's cup of tea. I've written several pieces myself where, for example, the pitch selection is not done by _slippery chicken_ but by another procedure altogether (e.g. my [_hyperboles_](http://michael-edwards.org/wp/?tag=hyperboles) series). Then there are pieces like [_don't flinch_](http://michael-edwards.org/wp/?p=35,) where _slippery-chicken_ events are generated and rendered into MIDI files, but a _slippery-chicken_ object itself is never instantiated.
-
-There are times however when you'd like to generate events on the fly and incorporate them somehow into a _slippery-chicken_ object in order to take advantage of the score-/MIDI-/sound-file writing capabilities of the _slippery-chicken_ class. The following example should get you started with this.
 
 ```lisp
 
 (in-package :sc)
 
-;;; or comment out and load tempus-perfectum.lsp by hand if working in another
-;;; directory
+;;; First let's generate an existing piece that we can clone and then act
+;;; upon. Comment out and load tempus-perfectum.lsp by hand if working in
+;;; another directory.
 (load-from-same-dir "tempus-perfectum.lsp")
 (proclaim '(special +tempus-perfectum+))
 
