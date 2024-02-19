@@ -85,8 +85,7 @@ unison playing over all notes of a piece.
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ;;; now actually do it, cloning the original so as not to have to reload, and/or
-;;; to enable easier comparisons
-
+;;; to enable easier comparisons.
 (let ((sc (tendency-unison (clone +tempus-perfectum+))))
   (cmn-display sc :size 10
                   :in-c t))
