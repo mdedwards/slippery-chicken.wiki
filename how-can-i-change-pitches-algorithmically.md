@@ -20,6 +20,7 @@ unison playing over all notes of a piece.
 ;;; upon. Comment out and load tempus-perfectum.lsp by hand if working in
 ;;; another directory.
 (load-from-same-dir "tempus-perfectum.lsp")
+;;; To avoid warnings about globals in the code below.
 (proclaim '(special +tempus-perfectum+))
 
 (defmethod tendency-unison ((sc slippery-chicken)
