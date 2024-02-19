@@ -73,9 +73,8 @@ unison playing over all notes of a piece.
                        (setf (pitch-or-chord event) main-player-note)
                        (incf changed-count))))
                (incf event-count)))
-    ;; bear in mind that we've only changed attacked notes' pitches, so any
-    ;; tied-to notes will be wrong! Helpfully the check-ties method takes care
-    ;; of fixing these :-)
+    ;; we've only changed attacked notes' pitches, so any tied-to notes will
+    ;; be wrong! Helpfully the check-ties method takes care of fixing these :-)
     (check-ties sc t)
     ;; these two for statistics' sake really
     (update-slots sc)
