@@ -1,8 +1,9 @@
 ### How can I change pitches algorithmically.
+
 I've made quite a few pieces with `make-slippery-chicken` where I'm not actually
-interested in the pitches generated, though I am very much interested in
+interested in the pitches generated, but I am very much interested in the
 rhythmic and other structures the function and resultant object offers. In those
-cases it's necessary to change instruments' pitches 'after the fact', using
+cases it's necessary to change instruments' pitches *after the fact*, using
 post-generation editing techniques. Below is an interesting example, prompted by
 Diana Ortiz, where a piece is first of all generated with
 `make-slippery-chicken`, then, according to a 'chance-curve', extrapolated over
