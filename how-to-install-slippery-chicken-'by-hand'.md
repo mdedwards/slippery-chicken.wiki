@@ -1,6 +1,6 @@
 # how to install slippery chicken 'by hand'
 
-> [!IMPORTANT]
+> [!WARNING]
 > Installing slippery chicken via `all.lsp`, as described in this document, is deprecated as
 > of version 1.1.0. If you want to keep using the old version of slippery chicken, please
 > use this tagged commit: https://github.com/mdedwards/slippery-chicken/releases/tag/pre-asdf.
