@@ -1,5 +1,14 @@
 # how to install slippery chicken 'by hand'
 
+> [!IMPORTANT]
+> Installing slippery chicken via `all.lsp`, as described in this document, is deprecated as
+> of version 1.1.0. If you want to keep using the old version of slippery chicken, please
+> use this tagged commit: https://github.com/mdedwards/slippery-chicken/releases/tag/pre-asdf.
+>
+> The installation process for version 1.1.0 is described [here](https://github.com/mdedwards/slippery-chicken/blob/master/install.md).
+
+---
+
 ### Try the script first
 If you've not worked with Lisp before and you don't have a working Lisp implementation on your computer, the first thing to try is the script-based installation of slippery-chicken and related components. This should work on Macs and Debian/Ubuntu Linux systems. Just start your terminal application, copy/paste the following line at the prompt, and hit return. Note that this will create a `lisp` directory in your home directory, or in your terminal's current working directory, so make sure you don't already have a lisp directory there (though the script will warn you, if that is the case).
 
