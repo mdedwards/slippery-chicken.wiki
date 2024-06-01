@@ -1,16 +1,16 @@
 # installation
 1. [quicklisp/asdf installation](https://github.com/mdedwards/slippery-chicken/blob/master/install.md)
-1. [how to install slippery-chicken 'by hand' (deprecated)](how-to-install-slippery-chicken-'by-hand')
 1. [using github](using-github)
+1. [how to install slippery-chicken 'by hand' (deprecated)](how-to-install-slippery-chicken-'by-hand')
 
 # slippery-chicken basics
 1. [which instruments are available in the standard instrument-palette?](which-instruments-are-available-in-the-standard-instrument-palette%3F)
-1. [empty bars](empty-bars)
-1. [how can I change the default directory for-output?](how-can-I-change-the-default-directory-for-output%3F)
+1. [how can I change the default directory for output?](how-can-I-change-the-default-directory-for-output%3F)
 1. [how can I change the range of instruments in the standard instrument-palette?](how-can-I-change-the-range-of-instruments-in-the-standard-instrument-palette%3F)
 1. [how can I stop (or start) slippery chicken from opening score files automatically?](how-can-I-stop-(or-start)-slippery-chicken-from-opening-score-files-automatically%3F)
 1. [how do I make a one-note rthm-seq with a chord?](how-do-I-make-a-one-note-rthm-seq-with-a-chord%3F)
 1. [set-limits by section](set-limits-by-section)
+1. [empty bars](empty-bars)
 
 ## advanced techniques
 ### slippery-chicken objects
@@ -20,7 +20,7 @@
 ### scores
 1. [graphics files as marks](graphics-files-as-marks)
 1. [three-quarter tone accidentals](three%E2%80%90quarter-tone-accidentals)
-1. [what to do when lilypond fails?(by Ruben Philipp)](what-to-do-when-lilypond-fails%3F-(by-Ruben-Philipp))
+1. [what to do when lilypond fails?](what-to-do-when-lilypond-fails%3F-(by-Ruben-Philipp))
 1. [tuplets with colons e.g 7:6](tuplets-with-colons)
 ### sound files
 1. [how can I use clm play like a sampler?](how-can-I-use-clm-play-like-a-sampler%3F)
