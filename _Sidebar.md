@@ -16,6 +16,7 @@
 ### slippery-chicken objects
 1. [combining bars](combining-bars)
 1. [combining chopped and unchopped rthm-seq palettes](combining-chopped-and-unchopped-rthm-seq-palettes)
+1. [how can I 'roll-my-own' slippery-chicken](How-can-I-'roll-my-own'-slippery-chicken%3F)
 ### scores
 1. [graphics files as marks](graphics-files-as-marks)
 1. [three-quarter tone accidentals](three%E2%80%90quarter-tone-accidentals)
@@ -23,8 +24,7 @@
 1. [tuplets with colons e.g 7:6](tuplets-with-colons)
 ### sound files
 1. [how can I use clm play like a sampler?](how-can-I-use-clm-play-like-a-sampler%3F)
-1. [how can I 'roll-my-own' slippery-chicken](How-can-I-'roll-my-own'-slippery-chicken%3F)
-1. [how do I output to csound or some other system?F](how-do-I-output-to-Csound-or-some-other-system%3F)
+1. [how do I output to csound or some other system?](how-do-I-output-to-Csound-or-some-other-system%3F)
 1. [sc as cac (computer-aided composition) by Rafael Valdez](sc-as-cac-(computer-aided-composition)-by-Rafael-Valdez)
 ### misc
 1. [updating sbcl & slippery-chicken](updating-sbcl-&-slippery-chicken)
