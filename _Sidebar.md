@@ -25,9 +25,9 @@
 ### sound files
 1. [how can I use clm play like a sampler?](how-can-I-use-clm-play-like-a-sampler%3F)
 1. [how do I output to csound or some other system?](how-do-I-output-to-Csound-or-some-other-system%3F)
-1. [sc as cac (computer-aided composition) by Rafael Valdez](sc-as-cac-(computer-aided-composition)-by-Rafael-Valdez)
 ### misc
 1. [updating sbcl & slippery-chicken](updating-sbcl-&-slippery-chicken)
+1. [sc as cac (computer-aided composition) by Rafael Valdez](sc-as-cac-(computer-aided-composition)-by-Rafael-Valdez)
 
 
 # post-generation editing
