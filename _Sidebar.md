@@ -5,7 +5,7 @@
 # slippery-chicken basics
 [which-instruments-are-available-in-the-standard-instrument-palette?](which-instruments-are-available-in-the-standard-instrument-palette%3F)<br>
 [empty bars](empty-bars)<br>
-[how can I change the default directory for-output?(how-can-I-change-the-default-directory-for-output%3F)<br>
+[how can I change the default directory for-output?](how-can-I-change-the-default-directory-for-output%3F)<br>
 [how can I change the range of instruments in the standard instrument-palette?](how-can-I-change-the-range-of-instruments-in-the-standard-instrument-palette%3F)<br>
 [how can I stop (or start) slippery chicken from opening score files automatically?](how-can-I-stop-(or-start)-slippery-chicken-from-opening-score-files-automatically%3F)<br>
 [how do I make a one-note rthm-seq with a chord?](how-do-I-make-a-one-note-rthm-seq-with-a-chord%3F)<br>
