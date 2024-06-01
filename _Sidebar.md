@@ -1,4 +1,5 @@
 # installation
+1. [quicklisp/asdf installation)(https://github.com/mdedwards/slippery-chicken/blob/master/install.md)
 1. [how to install slippery-chicken 'by hand' (deprecated)](how-to-install-slippery-chicken-'by-hand')
 1. [using github[(using-github)
 
