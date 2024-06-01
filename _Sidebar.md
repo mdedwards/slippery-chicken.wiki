@@ -4,7 +4,7 @@
 1. [using github](using-github)
 
 # slippery-chicken basics
-1. [which-instruments-are-available-in-the-standard-instrument-palette?](which-instruments-are-available-in-the-standard-instrument-palette%3F)
+1. [which instruments are available in the standard instrument-palette?](which-instruments-are-available-in-the-standard-instrument-palette%3F)
 1. [empty bars](empty-bars)
 1. [how can I change the default directory for-output?](how-can-I-change-the-default-directory-for-output%3F)
 1. [how can I change the range of instruments in the standard instrument-palette?](how-can-I-change-the-range-of-instruments-in-the-standard-instrument-palette%3F)
