@@ -19,8 +19,8 @@
 ### scores
 1. [graphics files as marks](graphics-files-as-marks)
 1. [three-quarter tone accidentals](three%E2%80%90quarter-tone-accidentals)
-1. [tuplets with colons e.g 7:6](tuplets-with-colons-e.g.-7:6)
 1. [what to do when lilypond fails?(by Ruben Philipp)](what-to-do-when-lilypond-fails%3F-(by-Ruben-Philipp))
+1. [tuplets with colons e.g 7:6](tuplets-with-colons-e.g.-7:6)
 ### sound files
 1. [how can I use clm play like a sampler?](how-can-I-use-clm-play-like-a-sampler%3F)
 1. [how can I 'roll-my-own' slippery-chicken](How-can-I-'roll-my-own'-slippery-chicken%3F)
